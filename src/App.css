@@ -1,0 +1,28 @@
+.ant-layout-header {
+  padding: 0 24px;
+}
+
+.ant-card {
+  transition: all 0.3s ease;
+}
+
+.ant-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15) !important;
+}
+
+.table-row-down {
+  background-color: #fef2f2 !important;
+}
+
+.table-row-up {
+  background-color: #f0fdf4 !important;
+}
+
+.ant-table-dark .table-row-down {
+  background-color: #7f1d1d !important;
+}
+
+.ant-table-dark .table-row-up {
+  background-color: #1f2937 !important;
+}
